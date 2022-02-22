@@ -1,5 +1,3 @@
-# Procedures
+# Emergency Procedures
 
-## Emergency Procedures
-
-## General Procedures
+# General Procedures
